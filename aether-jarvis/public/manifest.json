@@ -1,0 +1,18 @@
+{
+  "name": "AETHER — Interactive 3D Particle Universe",
+  "short_name": "AETHER",
+  "description": "AAA WebGL interactive particle universe with JARVIS natural voice control, dual-hand tracking, and multi-device touch physics.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000102",
+  "theme_color": "#010508",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
